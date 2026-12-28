@@ -1,69 +1,140 @@
-<img src="https://raw.githubusercontent.com/todayair/todayair/main/assets/wind-field.jpg" width="100%" alt="todayair · 今晚的风没有颜色。夜色中，一束青白色流线卷成风涡。" />
+<!-- GitHub profile README · todayair
+     仅使用 GitHub 支持的 Markdown / HTML；不依赖 CSS 或 JavaScript。
+     项目介绍以对应公开仓库 README 为依据，Fork 项目单独标注。
+     统计徽章由第三方实时提供，贡献图由本仓库既有 Actions 更新。
+-->
 
-我是 **todayair**，一个正在学 Agent 开发的学生。我在做一个[个人助手](https://github.com/todayair/todayair-personal-assistant-agent)：希望上次聊到一半的事，下次打开终端还能接着做。
+<div align="center">
 
-[项目作品](#项目作品) · [代码足迹](#代码足迹) · [全部仓库 ↗](https://github.com/todayair?tab=repositories) · [写封邮件 ↗](mailto:1649647826@qq.com)
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,55:0F766E,100:164E63&amp;height=210&amp;section=header&amp;text=todayair&amp;fontSize=60&amp;fontColor=F8FAFC&amp;fontAlignY=37&amp;animation=none&amp;desc=%E4%BB%8A%E6%99%9A%E7%9A%84%E9%A3%8E%E6%B2%A1%E6%9C%89%E9%A2%9C%E8%89%B2&amp;descSize=17&amp;descAlignY=60" alt="todayair · 今晚的风没有颜色 · 蓝绿动态波浪" />
+
+  <h3>一个正在学习 Agent 开发的学生</h3>
+  <p><sub>Learning · Building · Exploring</sub></p>
+
+  <p>
+    <a href="https://github.com/todayair?tab=repositories"><img src="https://img.shields.io/badge/Projects-0F766E?style=flat-square&amp;logo=github&amp;logoColor=white" alt="查看全部项目" /></a>
+    <a href="mailto:1649647826@qq.com"><img src="https://img.shields.io/badge/Email-334155?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="通过邮箱联系" /></a>
+    <img src="https://komarev.com/ghpvc/?username=todayair&amp;style=flat-square&amp;color=0f766e&amp;label=Profile+views" alt="主页访问量" />
+  </p>
+  <p><sub><a href="#关于我">关于我</a> &nbsp; / &nbsp; <a href="#项目作品">项目作品</a> &nbsp; / &nbsp; <a href="#代码足迹">代码足迹</a></sub></p>
+
+</div>
+
+## 关于我
+
+保持神秘......
+
+<p>
+  <img src="https://img.shields.io/badge/AI-Agent-0F766E?style=flat-square" alt="探索方向：AI Agent" />
+  <img src="https://img.shields.io/badge/Backend-Spring_Boot-334155?style=flat-square" alt="项目方向：Spring Boot 后端" />
+  <img src="https://img.shields.io/badge/Desktop-C%23_%2F_WPF-334155?style=flat-square" alt="项目方向：C# 与 WPF 桌面开发" />
+</p>
+
+### 项目里用到的工具
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,ts,java,spring,redis,rabbitmq,cs,dotnet,mysql,git&amp;perline=5&amp;theme=dark" />
+    <img width="280" src="https://skillicons.dev/icons?i=python,ts,java,spring,redis,rabbitmq,cs,dotnet,mysql,git&amp;perline=5&amp;theme=light" alt="Python、TypeScript、Java、Spring、Redis、RabbitMQ、C#、.NET、MySQL 与 Git" />
+  </picture>
+</p>
 
 ## 项目作品
 
-<sub>01 / AGENT</sub>
+### 01 · [Personal Assistant Agent](https://github.com/todayair/todayair-personal-assistant-agent)
 
-### [Personal Assistant Agent ↗](https://github.com/todayair/todayair-personal-assistant-agent)
+基于 **Pydantic AI + Harness** 构建的交互式 AI 助手。
 
-**换一次对话，助手还能记得什么？** 这个助手用向量和关键词一起检索长期记忆。你可以在终端里让它记一件待办，再打开网页控制台查看；两个入口共用同一份数据。
-
-[读记忆检索的实现 →](https://github.com/todayair/todayair-personal-assistant-agent/blob/main/memory.py) · [看如何运行 →](https://github.com/todayair/todayair-personal-assistant-agent#readme)
-
-<sub>Python · Pydantic AI · ChromaDB · FastAPI · Next.js</sub>
-
----
-
-<sub>02 / BACKEND</sub>
-
-### [TodayAir Dianping ↗](https://github.com/todayair/Dianping)
-
-抢一张优惠券，从点击到落库要经过什么？这个本地生活服务后端用 Redis 和 Lua 扣减库存，再由 RabbitMQ 把订单交给后台写入 MySQL。
-
-[沿着一笔秒杀订单读源码 →](https://github.com/todayair/Dianping/blob/master/todayair-dianping/src/main/java/com/todayair/service/impl/VoucherOrderServiceImpl.java)
-
-<sub>Java · Spring Boot · Redis · RabbitMQ</sub>
+<p>
+  <img src="https://img.shields.io/badge/AI-Agent-0F766E?style=flat-square" alt="AI Agent" />
+  <img src="https://img.shields.io/badge/TypeScript-334155?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <a href="https://github.com/todayair/todayair-personal-assistant-agent"><img src="https://img.shields.io/github/stars/todayair/todayair-personal-assistant-agent?style=flat-square&amp;label=Stars&amp;color=0f766e" alt="AI 助手项目的 GitHub Stars" /></a>
+</p>
 
 ---
 
-<sub>03 / DESKTOP</sub>
+### 02 · [TodayAir Dianping](https://github.com/todayair/Dianping)
 
-### [学生协作聊天室 ↗](https://github.com/todayair/Student-Collaboration-Chatroom)
+基于 **Spring Boot + Redis + RabbitMQ** 的本地生活服务平台后端，围绕商铺查询、秒杀与博客社交展开。
 
-输入同一门课的名字，两位同学就能匹配进一个学习小组，在桌面客户端聊天、分享文件。可以从服务端的匹配队列开始读。
+<p>
+  <img src="https://img.shields.io/badge/Spring_Boot-0F766E?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Redis-334155?style=flat-square&amp;logo=redis&amp;logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/RabbitMQ-334155?style=flat-square&amp;logo=rabbitmq&amp;logoColor=white" alt="RabbitMQ" />
+  <a href="https://github.com/todayair/Dianping"><img src="https://img.shields.io/github/stars/todayair/Dianping?style=flat-square&amp;label=Stars&amp;color=0f766e" alt="点评项目的 GitHub Stars" /></a>
+</p>
 
-[看两位同学如何匹配 →](https://github.com/todayair/Student-Collaboration-Chatroom/blob/main/StudentCollaborationChatroom/ChatServer/Server/MatchQueue.cs)
+---
 
-<sub>C# · .NET 8 · WPF · TCP · MySQL</sub>
+### 03 · [学生协作聊天室](https://github.com/todayair/Student-Collaboration-Chatroom)
+
+基于 **C# / .NET 8 + WPF** 的学生协作沟通平台，支持实时聊天、房间管理、课程匹配与文件分享。
+
+<p>
+  <img src="https://img.shields.io/badge/C%23_%2F_WPF-0F766E?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="C# 与 WPF" />
+  <img src="https://img.shields.io/badge/TCP-334155?style=flat-square" alt="TCP" />
+  <img src="https://img.shields.io/badge/MySQL-334155?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
+  <a href="https://github.com/todayair/Student-Collaboration-Chatroom"><img src="https://img.shields.io/github/stars/todayair/Student-Collaboration-Chatroom?style=flat-square&amp;label=Stars&amp;color=0f766e" alt="学生协作聊天室的 GitHub Stars" /></a>
+</p>
+
+---
 
 <details>
-<summary><b>学习书架</b> · 两个用于学习的 Fork</summary>
+  <summary><b>学习与探索 · Fork 项目</b></summary>
 
-- [all-in-rag](https://github.com/todayair/all-in-rag) — 跟着 [Datawhale 的教程](https://github.com/datawhalechina/all-in-rag)学习检索增强生成（RAG）。
-- [Ommateum](https://github.com/todayair/Ommateum) — 从数据上传到缺陷检测，了解一套视觉检测平台；[上游项目](https://github.com/x1a0qiya/Ommateum)。
+  <br />
+
+- [all-in-rag](https://github.com/todayair/all-in-rag) — RAG 技术全栈指南，Fork 自 [Datawhale](https://github.com/datawhalechina/all-in-rag)。
+- [Ommateum](https://github.com/todayair/Ommateum) — 通用视觉缺陷检测平台，Fork 自 [x1a0qiya/Ommateum](https://github.com/x1a0qiya/Ommateum)。
 
 </details>
 
 ## 代码足迹
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/todayair/todayair/output/github-contribution-grid-snake-dark.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/todayair/todayair/output/github-contribution-grid-snake.svg" alt="一条小蛇沿着 todayair 的 GitHub 贡献格移动" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=todayair&amp;theme=github_dark" />
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=todayair&amp;theme=github" alt="GitHub 统计：提交、仓库与贡献概况" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=todayair&amp;theme=github_dark" />
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=todayair&amp;theme=github" alt="按提交统计的语言分布" />
+  </picture>
+</p>
+
+### 让贡献记录动起来
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/todayair/todayair/output/github-contribution-grid-snake-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/todayair/todayair/output/github-contribution-grid-snake.svg" alt="动态贡献小蛇，由本仓库 GitHub Actions 自动更新" />
+  </picture>
+</p>
+
+### 每一次提交，都留下一点痕迹
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/todayair/todayair/main/profile-3d-contrib/profile-night-green.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/todayair/todayair/main/profile-3d-contrib/profile-green-animate.svg" alt="todayair 的 3D 贡献图，由 GitHub Actions 自动更新" />
+  </picture>
+</p>
 
 <details>
-<summary>切换视角：把贡献记录展开成一座 3D 城市</summary>
-<br />
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/todayair/todayair/main/profile-3d-contrib/profile-night-green.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/todayair/todayair/main/profile-3d-contrib/profile-green-animate.svg" alt="以立柱高度呈现每日贡献的三维图" />
-</picture>
+  <summary><b>展开更多 · 活跃概览</b></summary>
+
+  <br />
+
+  <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=todayair&amp;theme=github_dark" />
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=todayair&amp;theme=github" alt="GitHub 活跃概览" />
+    </picture>
+  </p>
+
 </details>
 
 ---
 
-很期待和你共同创造一片天地。
+<p align="center"><b>很期待和你共同创造一片天地。</b><br /><sub>Learning · Building · Exploring</sub></p>
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:164E63,55:0F766E,100:0F172A&amp;height=90&amp;section=footer" alt="蓝绿动态波浪页尾" /></p>
