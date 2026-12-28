@@ -92,6 +92,15 @@
 ## 代码足迹
 
 <p align="center">
+  <a href="https://github.com/LuciNyan/pixel-profile">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://pixel-profile.vercel.app/api/github-stats?username=todayair&amp;theme=blue_chill" />
+      <img width="640" src="https://pixel-profile.vercel.app/api/github-stats?username=todayair&amp;theme=summer" alt="todayair 的像素风 GitHub 统计卡：提交、贡献、议题与拉取请求" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=todayair&amp;theme=github_dark" />
     <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=todayair&amp;theme=github" alt="GitHub 统计：提交、仓库与贡献概况" />
